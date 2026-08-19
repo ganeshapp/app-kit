@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1068" height="336" viewBox="0 0 1068 336">
+<rect width="1068" height="336" fill="#0E0F11"/>
+<text x="30" y="60" font-family="system-ui, -apple-system, Helvetica, sans-serif" font-size="24" font-weight="600" fill="#F0F2F6">Marks</text>
+<text x="30" y="86" font-family="system-ui, -apple-system, Helvetica, sans-serif" font-size="13" fill="#A9B0BC">Lowercase initial, one idea punched through the counter. Shown with a different letter and accent each, as separate apps would be.</text>
+<rect x="38" y="104" width="152" height="152" rx="30" fill="#0E0F11" stroke="#59616E" stroke-opacity="0.5"/>
+<g transform="translate(45,111) scale(0.13477)"><circle cx="470.00" cy="560.00" r="158.00" fill="none" stroke="#FBBF24" stroke-width="84.00"/>
+<path fill="none" stroke="#FBBF24" stroke-width="84.00" stroke-linecap="round" stroke-linejoin="round" d="M 628.00,560.00 L 628.00,830.00 C 628.00,950.00 170.00,970.00 70.00,890.00"/>
+<path fill="none" stroke="#A9B0BC" stroke-width="28.20" stroke-linecap="round" stroke-linejoin="round" d="M 438.04,501.72 L 438.04,618.28 M 438.04,567.52 C 494.44,567.52 528.28,567.52 528.28,528.04"/>
+<circle cx="438.04" cy="501.72" r="20.30" fill="#E6E9EF"/>
+<circle cx="528.28" cy="528.04" r="20.30" fill="#E6E9EF"/></g>
+<text x="114.0" y="284" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A9B0BC">branch &#183; amber</text>
+<rect x="206" y="104" width="152" height="152" rx="30" fill="#0E0F11" stroke="#59616E" stroke-opacity="0.5"/>
+<g transform="translate(213,111) scale(0.13477)"><circle cx="470.00" cy="560.00" r="158.00" fill="none" stroke="#4C8DFF" stroke-width="84.00"/>
+<path fill="none" stroke="#4C8DFF" stroke-width="84.00" stroke-linecap="round" d="M 628.00,200.00 L 628.00,560.00"/>
+<rect x="405.14" y="495.14" width="58.28" height="58.28" rx="12.82" fill="#A9B0BC"/>
+<rect x="476.58" y="495.14" width="58.28" height="58.28" rx="12.82" fill="#E6E9EF"/>
+<rect x="405.14" y="566.58" width="58.28" height="58.28" rx="12.82" fill="#A9B0BC"/>
+<rect x="476.58" y="566.58" width="58.28" height="58.28" rx="12.82" fill="#E6E9EF"/></g>
+<text x="282.0" y="284" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A9B0BC">grid &#183; blue</text>
+<rect x="374" y="104" width="152" height="152" rx="30" fill="#0E0F11" stroke="#59616E" stroke-opacity="0.5"/>
+<g transform="translate(381,111) scale(0.13477)"><path fill="none" stroke="#34D399" stroke-width="84.00" stroke-linecap="round" d="M 312.00,200.00 L 312.00,560.00"/>
+<circle cx="470.00" cy="560.00" r="158.00" fill="none" stroke="#34D399" stroke-width="84.00"/>
+<polygon points="470.00,466.00 551.41,513.00 551.41,607.00 470.00,654.00 388.59,607.00 388.59,513.00" fill="#A9B0BC"/></g>
+<text x="450.0" y="284" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A9B0BC">hex &#183; green</text>
+<rect x="542" y="104" width="152" height="152" rx="30" fill="#0E0F11" stroke="#59616E" stroke-opacity="0.5"/>
+<g transform="translate(549,111) scale(0.13477)"><circle cx="470.00" cy="560.00" r="158.00" fill="none" stroke="#E879F9" stroke-width="84.00"/>
+<path fill="none" stroke="#E879F9" stroke-width="84.00" stroke-linecap="round" d="M 312.00,560.00 L 312.00,900.00"/>
+<circle cx="470.00" cy="560.00" r="67.68" fill="none" stroke="#A9B0BC" stroke-width="33.84"/></g>
+<text x="618.0" y="284" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A9B0BC">ring &#183; magenta</text>
+<rect x="710" y="104" width="152" height="152" rx="30" fill="#0E0F11" stroke="#59616E" stroke-opacity="0.5"/>
+<g transform="translate(717,111) scale(0.13477)"><circle cx="470.00" cy="560.00" r="158.00" fill="none" stroke="#2DD4BF" stroke-width="84.00"/>
+<path fill="none" stroke="#2DD4BF" stroke-width="84.00" stroke-linecap="round" d="M 628.00,402.00 L 628.00,760.00"/>
+<path fill="#A9B0BC" d="M 470.00,520.52 L 504.19,540.26 L 563.20,547.73 A 94.00,94.00 0 0,0 516.29,478.19 Z"/>
+<path fill="#E6E9EF" d="M 504.19,540.26 L 504.19,579.74 L 527.22,634.58 A 94.00,94.00 0 0,0 564.00,559.18 Z"/>
+<path fill="#A9B0BC" d="M 504.19,579.74 L 470.00,599.48 L 434.03,646.84 A 94.00,94.00 0 0,0 517.71,640.99 Z"/>
+<path fill="#E6E9EF" d="M 470.00,599.48 L 435.81,579.74 L 376.80,572.27 A 94.00,94.00 0 0,0 423.71,641.81 Z"/>
+<path fill="#A9B0BC" d="M 435.81,579.74 L 435.81,540.26 L 412.78,485.42 A 94.00,94.00 0 0,0 376.00,560.82 Z"/>
+<path fill="#E6E9EF" d="M 435.81,540.26 L 470.00,520.52 L 505.97,473.16 A 94.00,94.00 0 0,0 422.29,479.01 Z"/>
+<polygon points="470.00,520.52 504.19,540.26 504.19,579.74 470.00,599.48 435.81,579.74 435.81,540.26" fill="#0E0F11"/></g>
+<text x="786.0" y="284" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A9B0BC">shutter &#183; teal</text>
+<rect x="878" y="104" width="152" height="152" rx="30" fill="#0E0F11" stroke="#59616E" stroke-opacity="0.5"/>
+<g transform="translate(885,111) scale(0.13477)"><circle cx="512.00" cy="560.00" r="158.00" fill="none" stroke="#A78BFA" stroke-width="84.00"/>
+<rect x="442.44" y="538.29" width="18.80" height="43.43" rx="9.40" fill="#A9B0BC"/>
+<rect x="472.52" y="519.53" width="18.80" height="80.93" rx="9.40" fill="#E6E9EF"/>
+<rect x="502.60" y="510.65" width="18.80" height="98.70" rx="9.40" fill="#A9B0BC"/>
+<rect x="532.68" y="527.43" width="18.80" height="65.14" rx="9.40" fill="#E6E9EF"/>
+<rect x="562.76" y="543.22" width="18.80" height="33.56" rx="9.40" fill="#A9B0BC"/></g>
+<text x="954.0" y="284" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A9B0BC">wave &#183; violet</text>
+</svg>
